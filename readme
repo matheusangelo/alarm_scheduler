@@ -1,0 +1,21 @@
+# Alarm Scheduler Windows Service
+
+This project is a **Windows Service built with C# (.NET Framework)** that sends email alerts based on scheduling parameters stored in an **Oracle database**.
+
+The service periodically checks the database and sends alarms according to the configured frequency (daily, weekly, or monthly), ensuring that each alarm is executed **only once per period**.
+
+---
+
+## 🚀 Features
+
+- Windows Service (.NET Framework)
+- Oracle database integration
+- Email notifications via SMTP
+- Scheduling based on database parameters
+- Supports:
+  - Daily alarms
+  - Weekly alarms
+  - Monthly alarms
+- Protection against duplicate executions
+- Safe to restart (state stored in database)
+- Console mode for local debugging
